@@ -1,0 +1,5 @@
+{
+  "Model_path": "models/Ridge_pipeline.joblib",
+  "rmse": 9.762647225848562,
+  "MAE": 7.791437170116045
+}
