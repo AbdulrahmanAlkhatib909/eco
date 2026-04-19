@@ -20,9 +20,9 @@ eco_score_prediction/
 Get started 
 
 ## **1.installation** 
-clone the repository and install the requierd requierments 
+clone the repository and install the requierd dependencies 
 ```bash
-git clone [https://github.com/YourUsername/Eco-Score-prediction.git](https://github.com/YourUsername/Eco-Score-prediction.git)
+git clone [https://github.com/YourUsername/Eco-Score-prediction.git](https://github.com/AbdurahmanAlkhatib909/eco.git)
 cd Eco-Score-prediction
 pip install -r requirements.txt
 ```
@@ -30,7 +30,7 @@ pip install -r requirements.txt
 ## **2.Training the model**
 To train the Ridge model and save the pipeline to the model dir.
 ```bash
-python -m src.train --model_dir models --test_dit data
+python -m src.train --model_dir models --test_dir data
 ```
 
 ## **3- evaluate the model**
@@ -64,7 +64,7 @@ python -m src.predict --model_path models/Ridge_pipeline.joblib --input sample.j
     NOTE: I try some others models in EDA 
 
 ## Performance
-    Primary Metric: Mean Absolute Error (MAE),Root Mean Squered Erroe (RMSE) 
+    Primary Metric: Mean Absolute Error (MAE),Root Mean Squered Error (RMSE) 
     Best Alpha: 1.0 (Tuned via GridSearchCV)
 
 ## Result
